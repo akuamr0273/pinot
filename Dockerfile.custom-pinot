@@ -1,0 +1,5 @@
+# Dockerfile.custom-pinot
+FROM apachepinot/pinot:latest
+
+COPY pinot-plugins/pinot-stream-ingestion/pinot-kafka-3.0/target/pinot-kafka-3.0-1.6.0-SNAPSHOT-shaded.jar \
+  /opt/pinot/plugins/pinot-stream-ingestion/pinot-kafka-3.0/pinot-kafka-3.0-1.6.0-SNAPSHOT-shaded.jar
